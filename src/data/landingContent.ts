@@ -1,11 +1,14 @@
 import type { EnquiryCategory } from '../lib/enquiryValidation';
 
+const base = typeof import.meta !== 'undefined' ? (import.meta.env?.BASE_URL ?? '/') : '/';
+const img = (path: string) => `${base.replace(/\/$/, '')}${path}`;
+
 export const ASSETS = {
-  heroMobility: '/images/evidenow-hero-bus-tracking.webp',
-  aboutEcosystem: '/images/evidenow-kerala-mobility-ecosystem.webp',
-  schoolProduct: '/images/evidenow-school-bus-tracking.webp',
-  transitProduct: '/images/kerala-private-bus-tracking.webp',
-  ctaMobility: '/images/evidenow-connected-fleet-cta.webp',
+  heroMobility: img('/images/evidenow-hero-bus-tracking.webp'),
+  aboutEcosystem: img('/images/evidenow-kerala-mobility-ecosystem.webp'),
+  schoolProduct: img('/images/evidenow-school-bus-tracking.webp'),
+  transitProduct: img('/images/kerala-private-bus-tracking.webp'),
+  ctaMobility: img('/images/evidenow-connected-fleet-cta.webp'),
 } as const;
 
 export const CONTACT_INFO = {
