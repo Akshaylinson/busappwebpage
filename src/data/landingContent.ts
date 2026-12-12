@@ -12,12 +12,12 @@ export const ASSETS = {
 } as const;
 
 export const CONTACT_INFO = {
-  email: 'hello@evidenow.in',
-  phoneDisplay: '+91 484 402 8900',
-  phoneHref: 'tel:+914844028900',
-  whatsappDisplay: '+91 98470 28900',
-  whatsappHref: 'https://wa.me/919847028900',
-  location: 'Kochi, Kerala, India',
+  email: 'hello@codelessai.in',
+  phoneDisplay: '+91 70346 07887',
+  phoneHref: 'tel:+917034607887',
+  whatsappDisplay: '+91 70346 07887',
+  whatsappHref: 'https://wa.me/917034607887',
+  location: 'Kerala, India',
 } as const;
 
 export const SCHOOL_PARENT_FEATURES = [

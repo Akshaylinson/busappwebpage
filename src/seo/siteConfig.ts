@@ -98,9 +98,9 @@ export function getSiteConfig(requestOrigin?: string): SiteConfig {
   const gaMeasurementId =
     !isPlaceholderOrEmpty(gaRaw) && /^G-[A-Z0-9]+$/i.test(gaRaw) ? gaRaw : null;
 
-  const email = readEnv('BUSINESS_EMAIL') || 'hello@evidenow.in';
-  const phoneDisplay = readEnv('BUSINESS_PHONE') || '+91 484 402 8900';
-  const whatsappDisplay = readEnv('BUSINESS_WHATSAPP') || '+91 98470 28900';
+  const email = readEnv('BUSINESS_EMAIL') || 'hello@codelessai.in';
+  const phoneDisplay = readEnv('BUSINESS_PHONE') || '+91 70346 07887';
+  const whatsappDisplay = readEnv('BUSINESS_WHATSAPP') || '+91 70346 07887';
 
   const phoneDigits = sanitizeTelDigits(phoneDisplay) || '+914844028900';
   const whatsappDigits = whatsappDisplay.replace(/[^\d]/g, '') || '919847028900';
@@ -127,7 +127,7 @@ export function getSiteConfig(requestOrigin?: string): SiteConfig {
       phoneHref: `tel:${phoneDigits}`,
       whatsappDisplay,
       whatsappHref: `https://wa.me/${whatsappDigits}`,
-      location: 'Kochi, Kerala, India',
+      location: 'Kerala, India',
     },
     socialProfiles,
     appLinks: {
