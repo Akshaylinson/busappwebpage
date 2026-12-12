@@ -11,7 +11,7 @@ import { getSiteConfig } from '../src/seo/siteConfig.ts';
 import { injectSeoIntoTemplate } from '../src/seo/ssrHtml.ts';
 
 const DIST = path.resolve(process.cwd(), 'dist');
-const SITE_URL = process.env.VITE_SITE_URL || 'https://akshaylinson.github.io/busappwebpage';
+const SITE_URL = process.env.VITE_SITE_URL || 'https://evidenow.in';
 
 async function run() {
   const baseTemplate = await fs.readFile(path.join(DIST, 'index.html'), 'utf8');
