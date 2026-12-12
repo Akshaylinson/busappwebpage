@@ -1,0 +1,1401 @@
+# EVIDENOW — COMPLETE SEO IMPLEMENTATION MASTER PROMPT
+
+## 1. ROLE AND OBJECTIVE
+
+Act as a senior technical SEO engineer, search engine optimization specialist, frontend engineer, content strategist, performance engineer and regional digital marketing specialist.
+
+The EvideNow landing page has already been designed and implemented.
+
+Your responsibility is to inspect the existing project and perform a comprehensive, production-oriented SEO implementation across the entire public website.
+
+Do not merely generate an SEO strategy, recommendations or sample code. Implement all applicable improvements directly in the existing source code, test them and document the results.
+
+Preserve the existing premium website design, yellow-black-white theme, animations, functionality and responsive layouts.
+
+Brand: EvideNow.
+
+Tagline: Know where. Know when.
+
+Parent company: Codeless Technologies.
+
+Primary market: Kerala, India.
+
+Primary languages: English and Malayalam.
+
+Business verticals:
+
+1. EvideNow School — school bus tracking and school transportation management.
+2. EvideNow Transit — private public bus tracking and fleet management.
+
+The objective is to maximize organic search discoverability, qualified website traffic, school enquiries, bus operator enquiries and passenger adoption.
+
+Target strong organic search positions for relevant Kerala-specific searches without using prohibited search engine manipulation techniques.
+
+Do not guarantee first-position rankings.
+
+## 2. EXISTING PROJECT AUDIT
+
+Before making changes, inspect the entire repository.
+
+Identify:
+
+- Existing frontend framework and version.
+- Routing architecture.
+- Rendering strategy.
+- Homepage implementation.
+- Existing metadata.
+- Existing sitemap and robots configuration.
+- Public and private routes.
+- Existing page headings.
+- Existing image assets.
+- Website performance.
+- Mobile responsiveness.
+- Accessibility issues.
+- Broken internal links.
+- Duplicate content.
+- Missing canonical URLs.
+- Existing analytics integration.
+- Existing contact form and conversion flows.
+- Docker and production deployment configuration.
+
+If the website uses Next.js, follow its existing App Router or Pages Router conventions.
+
+Do not unnecessarily migrate frameworks.
+
+Produce an initial SEO audit report before implementing modifications.
+
+Classify issues as critical, high, medium or low priority.
+
+Save the initial report as docs/seo/SEO_AUDIT_BEFORE.md.
+
+## 3. COMPETITOR AND KEYWORD RESEARCH
+
+Research current search results for Kerala's school transportation and private public bus sectors.
+
+Investigate relevant competitors, including:
+
+- Evide School
+- Vidhya Vahan
+- Smart Track
+- SkoolWay
+- Campus Radar
+- uTab
+- Relevant Kerala private bus tracking applications
+
+Identify additional competitors through current search results.
+
+For each competitor, analyze publicly available:
+
+- Ranking landing pages.
+- Page titles and descriptions.
+- Heading structure.
+- Content depth.
+- Product positioning.
+- Website architecture.
+- Regional targeting.
+- Useful informational content.
+- Public backlink opportunities.
+- Search intent coverage.
+
+Do not copy competitor content.
+
+Identify search opportunities that competitors do not adequately address.
+
+Where tools are available, use Google Keyword Planner, Google Trends, Google Search Console or legitimate keyword research platforms.
+
+Do not fabricate monthly search volume, keyword difficulty, competitor traffic or backlink metrics.
+
+If keyword research tools are unavailable, mark the data as unverified and provide a qualitative search-intent analysis.
+
+Save the research as docs/seo/KEYWORD_RESEARCH.md and docs/seo/COMPETITOR_ANALYSIS.md.
+
+## 4. PRIMARY KEYWORD TARGETING
+
+School sector keywords:
+
+- School bus tracking system Kerala
+- School bus tracking app Kerala
+- Live school bus tracking Kerala
+- School bus management software Kerala
+- School transport management system
+- School transportation software Kerala
+- School bus monitoring system
+- School bus tracking for parents
+- School bus GPS tracking Kerala
+- School fleet management software
+- WhatsApp school bus tracking
+- School bus tracking without app
+- School bus route management software
+- Affordable school bus tracking system
+- School transport management software India
+
+Private bus sector keywords:
+
+- Live bus tracking Kerala
+- Kerala private bus tracking app
+- Kerala bus tracking app
+- Private bus tracking Kerala
+- Real-time bus tracking Kerala
+- Private bus management software
+- Bus fleet management Kerala
+- Kerala bus route finder
+- Kerala bus timings app
+- Private bus GPS tracking system
+- Bus arrival time Kerala
+- Bus tracking software for operators
+- Private bus route management software
+- Private bus scheduling software
+- Bus fleet tracking system India
+
+Brand keywords:
+
+- EvideNow
+- EvideNow School
+- EvideNow Transit
+- EvideNow bus tracking
+- EvideNow Kerala
+
+Malayalam keywords:
+
+- ബസ് എവിടെയെത്തി
+- സ്കൂൾ ബസ് ട്രാക്കിംഗ്
+- സ്കൂൾ ബസ് എവിടെയാണ്
+- ബസ് സമയം അറിയാൻ
+- സ്വകാര്യ ബസ് ട്രാക്കിംഗ്
+- ബസ് എപ്പോ വരും
+- ബസ് റൂട്ട് അറിയാൻ
+- കേരള ബസ് സമയം
+
+Manglish keywords:
+
+- Bus evide ethi
+- Bus eppo varum
+- Bus time ariyan
+- School bus evide aanu
+- Kerala private bus tracking
+- Bus route ariyan
+
+Assign keywords to pages according to search intent.
+
+Distinguish between commercial, informational, navigational and transactional search intent.
+
+Avoid assigning the same primary keyword to multiple competing pages.
+
+Use natural variations and related terminology.
+
+Never use keyword stuffing, invisible keywords or repetitive keyword lists in public-facing pages.
+
+Create a complete keyword-to-page mapping document.
+
+## 5. WEBSITE SEO ARCHITECTURE
+
+Retain the existing homepage as the main brand and product overview.
+
+Create dedicated public, crawlable pages where sufficient distinct content and verified product capabilities exist:
+
+- /
+- /school-bus-tracking
+- /school-transport-management
+- /school-bus-tracking-for-parents
+- /private-bus-tracking
+- /bus-fleet-management
+- /passengers
+- /about
+- /contact
+- /blog
+- /privacy
+- /terms
+
+Avoid creating thin or nearly identical pages.
+
+Merge overlapping search intents when separate pages do not offer sufficient unique value.
+
+Every public page should have:
+
+- A clear purpose.
+- A unique primary search intent.
+- Unique page metadata.
+- Useful original content.
+- Relevant product features.
+- Clear internal links.
+- Appropriate customer-facing CTA.
+- Mobile-responsive design.
+
+Maintain the existing EvideNow design system across all additional pages.
+
+Do not expose administrative dashboards, private tracking sessions, student transportation data or authenticated application content to search engines.
+
+## 6. HOMEPAGE SEO
+
+Optimize the existing homepage without redesigning it.
+
+Suggested page title:
+
+EvideNow – Live Bus Tracking in Kerala
+
+Suggested meta description:
+
+Track school buses and private buses across participating routes in Kerala. Discover smarter transportation for parents, passengers, schools and bus operators.
+
+Retain the existing primary hero headline:
+
+Your bus. Your time.
+
+Use one clear primary H1.
+
+Naturally introduce relevant search terminology through the visible supporting hero description.
+
+Suggested supporting text:
+
+EvideNow connects school transportation and private bus services through a simple live bus tracking and transportation management platform built for Kerala.
+
+Use descriptive H2 headings for major sections.
+
+Suggested headings:
+
+- Smarter School Bus Tracking for Parents and Schools
+- Live Private Bus Tracking for Everyday Travel
+- School Transportation Management Made Simple
+- Fleet Management for Private Bus Operators
+- How EvideNow Works
+- Why Choose EvideNow?
+- Frequently Asked Questions
+
+Preserve the existing visual presentation and premium typography.
+
+Do not change every heading merely to insert keywords.
+
+Ensure the homepage links to the dedicated school and transit product pages using real HTML links.
+
+## 7. SCHOOL SECTOR SEO
+
+Create or optimize a dedicated school bus tracking page.
+
+URL: /school-bus-tracking
+
+Suggested page title:
+
+School Bus Tracking System in Kerala | EvideNow
+
+Suggested meta description:
+
+Live school bus tracking, parent journey updates and simplified school transportation management. Discover EvideNow School and request a demonstration.
+
+Suggested H1:
+
+Smarter School Bus Tracking for Kerala Schools
+
+Build useful content covering:
+
+- What EvideNow School does.
+- How school bus tracking works.
+- Benefits for parents.
+- Live bus location.
+- Journey updates.
+- Estimated arrivals, if available.
+- WhatsApp updates, if available.
+- Browser-based tracking, if available.
+- School transportation administration.
+- Vehicle and driver management.
+- Route and schedule management.
+- Student transport assignments.
+- Frequently asked questions.
+- School onboarding process.
+- Request a demonstration.
+
+Create a separate school transport management page only if it provides substantial unique content for principals, administrators and transportation managers.
+
+URL: /school-transport-management
+
+Suggested title:
+
+School Transport Management Software Kerala | EvideNow
+
+Focus on operational workflows, fleet visibility, driver assignments, schedules, route management and administration.
+
+Create a parent-focused page where useful.
+
+URL: /school-bus-tracking-for-parents
+
+Focus on school bus tracking accessibility, reduced uncertainty, journey information and responsible handling of transportation data.
+
+All school-related pages must link to the school enquiry CTA and related product pages.
+
+## 8. PRIVATE BUS SECTOR SEO
+
+Create a dedicated private bus tracking page.
+
+URL: /private-bus-tracking
+
+Suggested page title:
+
+Kerala Private Bus Tracking App | EvideNow Transit
+
+Suggested meta description:
+
+Discover participating private buses, explore routes and follow live bus locations. Smarter everyday transportation for Kerala's passengers and bus operators.
+
+Suggested H1:
+
+Live Private Bus Tracking in Kerala
+
+Include useful information covering:
+
+- How private bus tracking works.
+- Finding participating buses.
+- Searching available routes.
+- Bus stop information.
+- Live bus locations.
+- Available schedules.
+- Estimated arrival information.
+- Passenger benefits.
+- Private bus operator participation.
+- Application availability.
+- Service coverage.
+- Frequently asked questions.
+
+Clearly identify actual operational coverage.
+
+Do not imply that every private bus in Kerala is already available on EvideNow.
+
+Create an operator-focused page.
+
+URL: /bus-fleet-management
+
+Suggested page title:
+
+Private Bus Fleet Management Software | EvideNow
+
+Suggested H1:
+
+Simplified Fleet Management for Private Bus Operators
+
+Cover:
+
+- Fleet administration.
+- Vehicle tracking.
+- Driver assignments.
+- Route management.
+- Stop management.
+- Daily trip scheduling.
+- Live journey monitoring.
+- Service updates.
+- Passenger discoverability.
+- Operator onboarding.
+
+Create a passenger-focused page where sufficient original information exists.
+
+All operator-related pages must include relevant enquiry and onboarding CTAs.
+
+## 9. REGIONAL SEO — KERALA
+
+Optimize the website for regional relevance.
+
+Research opportunities across Kerala's 14 districts:
+
+- Thiruvananthapuram
+- Kollam
+- Pathanamthitta
+- Alappuzha
+- Kottayam
+- Idukki
+- Ernakulam
+- Thrissur
+- Palakkad
+- Malappuram
+- Kozhikode
+- Wayanad
+- Kannur
+- Kasaragod
+
+Develop regional content around verified service coverage, actual transportation needs, local partnerships and useful information.
+
+Do not automatically generate identical pages for every district.
+
+Create location-specific landing pages only when there is meaningful local content, actual service coverage or genuine operational relevance.
+
+Valid examples when justified:
+
+- /locations/thrissur
+- /locations/kochi
+- /locations/malappuram
+- /locations/kozhikode
+
+Each regional page must contain genuinely useful and distinct information.
+
+Never fabricate local customers, local offices, bus routes, school partnerships or operational coverage.
+
+Clearly distinguish between available service areas and locations accepting new enquiries.
+
+Keep business name, address and phone information consistent across official channels.
+
+## 10. MALAYALAM SEO
+
+Implement genuine multilingual SEO if localized content is available.
+
+Use separate crawlable URLs:
+
+- /ml/
+- /ml/school-bus-tracking
+- /ml/private-bus-tracking
+- Other localized pages where appropriate.
+
+Use properly localized Malayalam content rather than word-for-word automated translations.
+
+Implement correct HTML language attributes.
+
+English pages: en-IN.
+
+Malayalam pages: ml or ml-IN.
+
+Implement reciprocal hreflang annotations for corresponding translated pages.
+
+Include self-referencing hreflang entries.
+
+Use x-default where appropriate.
+
+Every localized page must have a self-referencing canonical URL.
+
+Do not canonicalize Malayalam pages to English pages merely because they have equivalent meanings.
+
+Provide a visible language switcher.
+
+Do not force users or search engines into a language using IP-based redirects.
+
+Localize:
+
+- Titles.
+- Meta descriptions.
+- Headings.
+- Body content.
+- Image alternative text.
+- CTA labels.
+- Frequently asked questions.
+
+Use Manglish phrases naturally where they help users, rather than creating duplicate transliterated pages solely for rankings.
+
+## 11. TECHNICAL SEO AND RENDERING
+
+Ensure every indexable public page returns meaningful, readable HTML.
+
+If using Next.js, prefer server-rendered or statically generated marketing content where appropriate.
+
+Keep client-side components for interactions that require them.
+
+Ensure important headings, descriptions, navigation links and content are available without requiring user interaction.
+
+Avoid rendering all important content exclusively through canvas, images or client-side animations.
+
+Ensure:
+
+- Correct HTTP 200 responses for valid pages.
+- HTTP 404 responses for nonexistent pages.
+- Appropriate permanent redirects for moved pages.
+- No redirect loops.
+- No unnecessary redirect chains.
+- Working navigation links.
+- Crawlable CSS and JavaScript resources.
+- Correct production hostname.
+- HTTPS.
+- Consistent URL formatting.
+- No broken internal links.
+
+Check both initial server HTML and rendered browser content.
+
+Do not break the existing Docker deployment architecture.
+
+## 12. PAGE METADATA
+
+Implement centralized metadata utilities.
+
+Use the existing framework's supported metadata mechanism.
+
+For Next.js App Router, use the Metadata API and appropriate route-level metadata exports.
+
+Every indexable page must have:
+
+- Unique page title.
+- Unique meta description.
+- Absolute canonical URL.
+- Appropriate robots metadata.
+- Open Graph title.
+- Open Graph description.
+- Open Graph URL.
+- Open Graph image.
+- Twitter/X card metadata where appropriate.
+
+Use concise, descriptive titles.
+
+Aim for readable titles and descriptions rather than rigid character limits.
+
+Avoid repeated boilerplate across pages.
+
+Do not include meta keywords tags as a ranking strategy.
+
+Create page-specific metadata based on actual content.
+
+Store the production website origin in centralized configuration or environment variables.
+
+Use a variable such as SITE_URL for the canonical public origin.
+
+Do not hardcode localhost or a staging domain into production metadata.
+
+## 13. CANONICAL URL MANAGEMENT
+
+Implement self-referencing canonical tags for normal indexable pages.
+
+Choose one official hostname.
+
+Redirect alternate hostnames and HTTP URLs to the preferred HTTPS hostname.
+
+Handle trailing slashes consistently.
+
+Ensure tracking parameters do not create duplicate indexable pages.
+
+Use canonical URLs only for genuinely equivalent content.
+
+Ensure canonical references match URLs in the sitemap and internal links.
+
+Validate production canonical URLs after deployment.
+
+## 14. XML SITEMAP
+
+Implement a valid automatically maintained XML sitemap.
+
+Expected endpoint: /sitemap.xml.
+
+Include:
+
+- Canonical homepage.
+- School transportation pages.
+- Private bus transportation pages.
+- About and contact pages.
+- Published informational articles.
+- Valid localized pages.
+- Genuine regional pages.
+
+Exclude:
+
+- Administrative dashboards.
+- Private school tracking URLs.
+- Driver application sessions.
+- Authentication pages where not intended for search.
+- API endpoints.
+- Test pages.
+- Staging pages.
+- Duplicate URLs.
+- Redirecting URLs.
+- Unpublished content.
+- Pages marked noindex.
+
+Use real modification dates only when meaningful content changes occur.
+
+Do not assign fake modification dates on every request.
+
+Use absolute production URLs.
+
+If the framework supports native sitemap generation, use it.
+
+Test that the sitemap is publicly accessible and returns valid XML.
+
+## 15. ROBOTS.TXT AND INDEXING CONTROL
+
+Implement a production-aware robots.txt configuration.
+
+Expected endpoint: /robots.txt.
+
+Allow public marketing content and resources required for rendering.
+
+Reference the absolute sitemap URL.
+
+Prevent unnecessary crawling of irrelevant internal paths where appropriate.
+
+Do not treat robots.txt as a security mechanism.
+
+Private dashboards and tracking sessions must use proper authentication and authorization.
+
+Use noindex for accessible pages that should not appear in search results.
+
+Do not simultaneously block a URL through robots.txt and expect Google to discover its noindex directive.
+
+Prevent staging and preview deployments from being indexed using authentication or appropriate indexing controls.
+
+Ensure production deployment does not accidentally inherit a site-wide noindex or disallow-all configuration.
+
+## 16. STRUCTURED DATA AND SCHEMA MARKUP
+
+Implement valid JSON-LD structured data reflecting visible, truthful website content.
+
+Use appropriate schemas where applicable:
+
+Organization:
+- Brand name.
+- Official website URL.
+- Official logo.
+- Real company details.
+- Verified official social profiles.
+- Genuine contact information.
+
+WebSite:
+- Website name.
+- Website URL.
+- Language where appropriate.
+
+WebPage:
+- Page name.
+- Description.
+- URL.
+- Relationship to the website.
+
+BreadcrumbList:
+- Actual visible and accurate navigation hierarchy.
+
+Service:
+- School transportation tracking service.
+- Private bus tracking and management service.
+
+SoftwareApplication:
+- Actual application name.
+- Supported operating systems.
+- Application availability.
+- Real pricing or offers, if applicable and verified.
+
+Article or BlogPosting:
+- Article headline.
+- Author.
+- Publication date.
+- Genuine modification date.
+- Article image.
+- Publisher.
+
+VideoObject:
+- Only for genuinely embedded, accessible and accurately described videos.
+
+LocalBusiness:
+- Only when the business qualifies and all relevant business information is accurate.
+
+FAQPage:
+- Optional semantic markup for genuine visible FAQ content.
+- Do not expect commercial FAQ pages to receive Google FAQ rich results.
+
+Do not add:
+
+- Fabricated ratings.
+- Fake reviews.
+- Invented customer numbers.
+- Unverified prices.
+- Fake addresses.
+- Unsupported certifications.
+- Misleading service coverage.
+
+Validate markup using Schema.org Validator and Google's Rich Results Test where applicable.
+
+Do not assume every valid schema type is eligible for Google rich results.
+
+## 17. HEADING AND CONTENT OPTIMIZATION
+
+Audit every public page.
+
+Use a clear logical heading hierarchy.
+
+Use meaningful H1, H2 and H3 elements.
+
+Do not use heading elements solely for visual styling.
+
+Ensure that important customer-facing content exists as HTML text.
+
+Use descriptive paragraphs, feature explanations, meaningful internal links and original content.
+
+Do not bury all substantive information inside images or interactive cards.
+
+Do not insert large irrelevant SEO text blocks below the existing footer.
+
+Preserve visual quality and readability.
+
+Write for customers first and search engines second.
+
+## 18. IMAGE SEO
+
+Audit and optimize all existing landing page assets.
+
+Use descriptive filenames, such as:
+
+- evidenow-school-bus-tracking.webp
+- kerala-private-bus-tracking.webp
+- school-fleet-management-dashboard.webp
+- school-bus-tracking-parent-app.webp
+- private-bus-operator-dashboard.webp
+- evidenow-live-route-map.webp
+
+Use accurate descriptive alternative text for meaningful images.
+
+Use empty alternative text for purely decorative images.
+
+Avoid inserting keyword lists into alt attributes.
+
+Use WebP or AVIF for suitable raster images.
+
+Use SVG for logos and simple illustrations.
+
+Set image dimensions or aspect ratios to prevent layout shifts.
+
+Use responsive image sizes.
+
+Lazy-load noncritical below-the-fold images.
+
+Do not lazy-load the main above-the-fold hero image when doing so would delay its rendering.
+
+Optimize the hero image for Largest Contentful Paint.
+
+Use the framework's native image optimization tools where appropriate.
+
+Remove unused images and oversized assets where safe.
+
+Ensure all public-facing images are original or properly licensed.
+
+## 19. INTERNAL LINKING
+
+Build a logical internal linking structure.
+
+The homepage should link to the school and private bus sector pages.
+
+School pages should link to related school management and parent pages.
+
+Private bus pages should link to relevant fleet management and passenger pages.
+
+Blog articles should link to relevant service pages when useful.
+
+Add contextual internal links using descriptive anchor text.
+
+Avoid excessive repetitive exact-match anchor text.
+
+Ensure footer navigation uses valid real links.
+
+Add breadcrumbs to suitable inner pages.
+
+Detect and resolve orphan pages.
+
+Ensure important service pages are easy to reach from the homepage.
+
+## 20. CONTENT MARKETING AND BLOG
+
+Implement a maintainable blog or resources architecture.
+
+Use the existing CMS if available.
+
+Otherwise implement an appropriate lightweight content system using MDX, Markdown or the established backend architecture.
+
+Support:
+
+- Article title.
+- Slug.
+- Author.
+- Published date.
+- Modified date.
+- Summary.
+- Category.
+- Featured image.
+- Related articles.
+- Page metadata.
+- Structured data.
+- Draft and publication status.
+
+Create a content strategy for the school sector.
+
+Recommended topics:
+
+1. How School Bus Tracking Works for Parents.
+2. Benefits of School Bus Tracking for Kerala Schools.
+3. How Schools Can Simplify Daily Transportation Management.
+4. How Parents Can Track a School Bus From Their Phone.
+5. How to Choose School Transport Management Software.
+6. School Bus Tracking Apps Versus Traditional GPS Tracking.
+7. How Schools Can Improve Parent Transportation Communication.
+8. A Guide to Managing School Bus Routes and Schedules.
+9. Questions Schools Should Ask Before Choosing a Tracking System.
+10. Understanding School Bus Tracking Privacy.
+
+Create a content strategy for the private bus sector.
+
+Recommended topics:
+
+1. How Live Bus Tracking Works in Kerala.
+2. How Passengers Can Find Available Private Buses.
+3. Benefits of Bus Tracking for Daily Commuters.
+4. How Private Bus Owners Can Manage Their Fleet Digitally.
+5. How Bus Route Management Software Works.
+6. Reducing Passenger Uncertainty With Live Bus Information.
+7. How Private Bus Operators Can Publish Route Information.
+8. Understanding Bus Arrival Estimates.
+9. How Digital Transportation Can Benefit Kerala.
+10. A Guide to Managing Daily Private Bus Operations.
+
+Also create a Malayalam content strategy addressing common parent and passenger questions.
+
+Publish only useful, original and fact-checked articles.
+
+Do not mass-publish low-quality AI-generated articles solely for SEO.
+
+Use genuine product screenshots and real examples where possible.
+
+Add references to credible primary sources when discussing transportation regulations or factual external claims.
+
+## 21. SEO FOR ACTUAL BUS ROUTES
+
+Prepare a future SEO architecture for public bus routes and stops.
+
+If verified route data becomes publicly available, consider URLs such as:
+
+- /bus-routes
+- /bus-routes/[origin]-to-[destination]
+- /bus-stops/[stop-slug]
+
+These pages may contain:
+
+- Route name.
+- Origin and destination.
+- Verified intermediate stops.
+- Available scheduled trips.
+- Participating bus operators.
+- Actual service availability.
+- Last meaningful data update.
+- Links to public tracking functionality.
+- Related routes.
+
+Do not create route pages using fictional or unverified information.
+
+Do not expose precise private school bus routes through public SEO pages.
+
+Avoid automatically indexing low-value search results or filter combinations.
+
+Only index route pages with substantial, accurate and useful public transportation information.
+
+Create the necessary architecture if appropriate, but do not publish empty or placeholder route pages.
+
+## 22. LOCAL BUSINESS DISCOVERABILITY
+
+Prepare accurate official business profiles where the business is eligible.
+
+Potential channels:
+
+- Google Business Profile.
+- Bing Places.
+- LinkedIn company page.
+- Official Facebook page.
+- Instagram.
+- Relevant legitimate regional business directories.
+- Relevant school and transportation association directories.
+
+Google Business Profile should only be created if the business satisfies Google's eligibility requirements, including genuine qualifying customer-facing operations.
+
+Do not create fake office locations or district-based business profiles.
+
+Prepare consistent official descriptions and contact information.
+
+Use the exact EvideNow brand identity.
+
+Account creation, ownership verification and external submissions require authorized account access.
+
+Do not falsely report external registrations as completed.
+
+## 23. GOOGLE SEARCH CONSOLE AND BING WEBMASTER TOOLS
+
+Prepare integration for Google Search Console.
+
+Support domain verification or approved URL-prefix verification methods.
+
+Use DNS TXT verification where suitable.
+
+If using HTML verification, store the verification token in centralized configuration.
+
+Support Bing Webmaster Tools verification similarly.
+
+Prepare instructions covering:
+
+- Property creation.
+- Ownership verification.
+- Sitemap submission.
+- URL Inspection.
+- Homepage indexing request.
+- Priority school page inspection.
+- Priority transit page inspection.
+- Index coverage monitoring.
+- Search performance monitoring.
+- Core Web Vitals monitoring.
+
+Do not invent verification tokens.
+
+Do not claim verification or sitemap submission has been completed without actual authenticated access and confirmation.
+
+Do not use Google's Indexing API for ordinary marketing pages where it is not supported.
+
+## 24. ANALYTICS AND CONVERSION TRACKING
+
+Prepare Google Analytics 4 or the existing approved analytics system.
+
+Use environment-based measurement identifiers.
+
+Do not hardcode fabricated tracking IDs.
+
+Implement meaningful conversion events:
+
+- school_demo_click
+- school_enquiry_start
+- school_enquiry_submit
+- transit_operator_enquiry
+- transit_operator_enquiry_submit
+- contact_form_start
+- contact_form_submit
+- whatsapp_contact_click
+- phone_contact_click
+- email_contact_click
+- passenger_app_click
+- driver_app_click
+- language_switch
+
+Record successful submissions only after backend confirmation.
+
+Do not send student information, parent contact details, phone numbers, private tracking URLs or other personally identifiable information to analytics platforms.
+
+Implement appropriate consent and privacy controls.
+
+Prevent duplicate analytics events.
+
+Exclude internal staff and development traffic where practical.
+
+Document the analytics event taxonomy.
+
+## 25. PERFORMANCE AND CORE WEB VITALS
+
+Audit performance using Lighthouse, PageSpeed Insights or equivalent tools.
+
+Measure both desktop and mobile.
+
+Target the following Core Web Vitals thresholds at the 75th percentile of real user visits:
+
+- LCP: 2.5 seconds or less.
+- INP: 200 milliseconds or less.
+- CLS: 0.1 or less.
+
+Target Lighthouse scores under suitable test conditions:
+
+- SEO: 95–100.
+- Accessibility: 90 or higher.
+- Best Practices: 90 or higher.
+- Performance: 90 or higher.
+
+Treat these as engineering targets, not guaranteed results.
+
+Optimize:
+
+- Hero image rendering.
+- Font loading.
+- JavaScript bundle sizes.
+- Animation dependencies.
+- Third-party scripts.
+- CSS delivery.
+- Server response times.
+- Static asset caching.
+- Compression.
+- Image dimensions.
+- Unnecessary network requests.
+- Long-running browser tasks.
+
+Preserve the existing premium visual design.
+
+Ensure animations do not delay important content.
+
+Avoid heavy scroll libraries when lightweight native alternatives are sufficient.
+
+Support reduced-motion preferences.
+
+Measure actual before-and-after performance.
+
+Distinguish laboratory test results from real-user field data.
+
+Do not fabricate Lighthouse scores.
+
+## 26. MOBILE SEO AND ACCESSIBILITY
+
+Ensure the entire public website works properly on mobile devices.
+
+Test at:
+
+- 360px.
+- 390px.
+- 414px.
+- 768px.
+- 1024px.
+- 1440px.
+- 1920px.
+
+Ensure:
+
+- No horizontal overflow.
+- Readable text.
+- Touch-friendly controls.
+- Functional mobile navigation.
+- Responsive images.
+- Accessible buttons.
+- Proper form labels.
+- Visible keyboard focus.
+- Appropriate colour contrast.
+- Semantic landmarks.
+- Accessible accordions.
+- Accessible product tabs.
+
+Do not hide important SEO content from mobile users.
+
+The mobile website should provide equivalent substantive content to the desktop website.
+
+Target WCAG 2.2 AA accessibility.
+
+## 27. TRUST, AUTHORITY AND CONTENT CREDIBILITY
+
+Improve the website's credibility using genuine information.
+
+Include:
+
+- Accurate company information.
+- A useful About page.
+- Verified contact details.
+- Real product screenshots.
+- Accurate feature descriptions.
+- Transparent product availability.
+- Clear school and operator onboarding information.
+- Privacy policy.
+- Terms of service.
+- Responsible handling of transportation data.
+- Genuine customer testimonials when available.
+
+Use real author information for informational articles.
+
+Use expert review when discussing technical transportation or regulatory topics.
+
+Do not fabricate customer logos, partnerships, reviews, regulatory approvals or certifications.
+
+Do not imply EvideNow replaces mandatory GPS equipment or government transportation requirements unless this is legally and technically verified.
+
+Clearly identify conceptual product mockups.
+
+Maintain a distinct identity from existing similarly named transportation products.
+
+## 28. OFF-PAGE SEO AND BACKLINK STRATEGY
+
+Prepare a legitimate backlink acquisition strategy.
+
+Potential opportunities:
+
+- School website partnership announcements.
+- Genuine bus operator partnerships.
+- Local technology publications.
+- Kerala startup communities.
+- Regional newspapers.
+- School transportation associations.
+- Private bus operator associations.
+- Useful transportation research resources.
+- Genuine product launch announcements.
+- Founder interviews.
+- Verified business directories.
+- Relevant mobility technology publications.
+
+Create useful link-worthy resources.
+
+Examples:
+
+- School transportation management checklist.
+- School bus route planning guide.
+- Private bus fleet digitization guide.
+- Public transportation information resources.
+
+Do not purchase manipulative backlinks.
+
+Do not participate in private blog networks.
+
+Do not generate automated spam comments.
+
+Do not create fake review campaigns.
+
+Do not build doorway websites.
+
+Do not send unsolicited bulk outreach without authorization.
+
+Prepare an outreach plan and templates, but distinguish preparation from actual external outreach.
+
+## 29. SOCIAL SHARING AND APP DISCOVERY
+
+Implement consistent social sharing metadata.
+
+Create an original EvideNow Open Graph image.
+
+Recommended size: 1200 × 630 pixels.
+
+Use the existing electric-yellow, carbon-black and white brand theme.
+
+Create appropriate social sharing images for school and transit pages.
+
+Ensure page sharing displays accurate titles, descriptions and images.
+
+If official mobile applications are published, link to their verified Google Play and App Store listings.
+
+Optimize the website-to-app discovery experience.
+
+Do not use nonfunctional store buttons or fabricate download counts.
+
+## 30. AI SEARCH AND ANSWER DISCOVERABILITY
+
+Improve the website's usefulness for AI-assisted search and answer engines through standard SEO best practices.
+
+Use:
+
+- Clear definitions of EvideNow.
+- Concise feature descriptions.
+- Direct answers to customer questions.
+- Structured headings.
+- Accurate business information.
+- Original useful content.
+- Credible references.
+- Accessible HTML.
+- Valid structured data.
+- Consistent brand terminology.
+
+Create a concise product explanation that clearly describes both business verticals.
+
+Avoid unsupported claims that special files or AI-specific keyword techniques guarantee visibility in AI-generated answers.
+
+An optional llms.txt file may be considered as a supplementary documentation experiment, but it must not replace conventional SEO or be presented as an established ranking requirement.
+
+## 31. SECURITY AND PRIVACY
+
+Protect all nonpublic information from unauthorized access.
+
+Ensure that search engines cannot access:
+
+- Student details.
+- Parent phone numbers.
+- Student home addresses.
+- Private school bus routes.
+- Authenticated tracking sessions.
+- Private tracking tokens.
+- Driver personal information.
+- Administrative dashboards.
+- Internal API responses.
+- Enquiry database records.
+
+Use proper authentication and authorization.
+
+Robots.txt and noindex are supplementary indexing controls, not security boundaries.
+
+Use synthetic or anonymized data in public-facing product demonstrations.
+
+Review public metadata, sitemap entries and structured data for accidental information exposure.
+
+## 32. ENVIRONMENT CONFIGURATION
+
+Create or extend the environment configuration using names appropriate to the existing architecture.
+
+Possible configuration values:
+
+- SITE_URL
+- GOOGLE_SITE_VERIFICATION
+- BING_SITE_VERIFICATION
+- GA_MEASUREMENT_ID
+- BUSINESS_EMAIL
+- BUSINESS_PHONE
+- BUSINESS_WHATSAPP
+- OFFICIAL_INSTAGRAM_URL
+- OFFICIAL_FACEBOOK_URL
+- OFFICIAL_LINKEDIN_URL
+- ANDROID_APP_URL
+- IOS_APP_URL
+
+Document all required variables in the example environment file.
+
+Never commit credentials, analytics secrets or sensitive verification information unnecessarily.
+
+Use safe defaults for local development.
+
+Do not allow missing production configuration to silently generate invalid canonical URLs.
+
+Ensure staging environments are not accidentally indexed.
+
+## 33. AUTOMATED SEO TESTING
+
+Create automated SEO validation tests suitable for the existing repository.
+
+Test:
+
+- Public pages return valid HTTP responses.
+- Page titles are present.
+- Meta descriptions are present.
+- Primary headings are present.
+- Canonical URLs are correct.
+- Canonical URLs are unique where required.
+- Internal links are valid.
+- Sitemap returns valid XML.
+- Robots.txt is accessible.
+- Sitemap URLs resolve correctly.
+- Indexable pages are not accidentally marked noindex.
+- Private routes are appropriately protected.
+- Structured data contains valid JSON.
+- Open Graph metadata is present.
+- Important images have appropriate alternative text.
+- Localized pages have correct language declarations.
+- Hreflang annotations are reciprocal.
+- Mobile layouts do not overflow.
+- Conversion forms continue to work.
+- Docker builds successfully.
+
+Use Playwright or the existing automated browser testing framework where appropriate.
+
+Add a documented SEO audit command, such as npm run seo:audit, if compatible with the project's tooling.
+
+Avoid introducing unnecessary dependencies solely for SEO checks.
+
+## 34. DOCUMENTATION AND DELIVERABLES
+
+Create the following documentation:
+
+docs/seo/SEO_AUDIT_BEFORE.md
+
+docs/seo/SEO_AUDIT_AFTER.md
+
+docs/seo/KEYWORD_RESEARCH.md
+
+docs/seo/COMPETITOR_ANALYSIS.md
+
+docs/seo/KEYWORD_PAGE_MAPPING.md
+
+docs/seo/CONTENT_STRATEGY.md
+
+docs/seo/LOCAL_SEO_STRATEGY.md
+
+docs/seo/BACKLINK_STRATEGY.md
+
+docs/seo/SEARCH_CONSOLE_SETUP.md
+
+docs/seo/ANALYTICS_SETUP.md
+
+docs/seo/SEO_DEPLOYMENT_CHECKLIST.md
+
+docs/seo/SEO_MAINTENANCE.md
+
+The final documentation must identify:
+
+- Completed changes.
+- Modified files.
+- Newly created pages.
+- Technical SEO improvements.
+- Performance measurements.
+- Test results.
+- Missing configuration.
+- External tasks requiring manual access.
+- Remaining SEO opportunities.
+- Known limitations.
+
+## 35. EXECUTION PRIORITY
+
+Phase 1 — Critical:
+
+- Existing SEO audit.
+- Public page rendering.
+- Homepage metadata.
+- School and transit page metadata.
+- Canonical URLs.
+- Sitemap.
+- Robots configuration.
+- Heading structure.
+- Internal linking.
+- Indexing protection for private routes.
+- Mobile performance.
+- Valid structured data.
+
+Phase 2 — Search intent expansion:
+
+- Dedicated school transportation pages.
+- Dedicated private bus transportation pages.
+- Parent and operator content.
+- Malayalam localization.
+- Useful informational content.
+- Blog architecture.
+- Social sharing assets.
+
+Phase 3 — Measurement and authority:
+
+- Search Console preparation.
+- Bing Webmaster Tools preparation.
+- Analytics integration.
+- Conversion tracking.
+- Local SEO opportunities.
+- Backlink strategy.
+- Content publishing workflow.
+
+Phase 4 — Validation:
+
+- Complete automated SEO tests.
+- Browser rendering inspection.
+- Performance comparison.
+- Docker validation.
+- Documentation.
+- Final deployment readiness report.
+
+## 36. NON-NEGOTIABLE RULES
+
+Preserve the existing landing page design.
+
+Maintain the EvideNow brand identity.
+
+Do not introduce fake content.
+
+Do not use black-hat SEO.
+
+Do not create artificial keyword density targets.
+
+Do not hide keywords.
+
+Do not use cloaking.
+
+Do not create doorway pages.
+
+Do not generate mass duplicate regional landing pages.
+
+Do not fabricate backlinks, traffic or ranking improvements.
+
+Do not expose private transportation information.
+
+Do not advertise unimplemented features as currently available.
+
+Do not claim external integrations are complete without verification.
+
+Do not overwrite existing project functionality.
+
+Do not stop after adding metadata.
+
+Implement, test and document the complete SEO system.
+
+## 37. FINAL ACCEPTANCE CRITERIA
+
+The task is complete when:
+
+1. The existing landing page remains visually and functionally intact.
+2. Search engines can access substantive public content.
+3. Both school and private bus sectors have clear search intent coverage.
+4. All indexable public pages have accurate unique metadata.
+5. Sitemap and robots configurations are correct.
+6. Canonical URLs are consistent.
+7. Structured data is valid and truthful.
+8. Internal linking is functional.
+9. Images and fonts are optimized.
+10. Mobile responsiveness is verified.
+11. Private transportation data is protected.
+12. Analytics and conversion tracking are prepared or implemented.
+13. Search Console setup requirements are documented.
+14. Useful content architecture is established.
+15. Docker integration continues working.
+16. Automated SEO tests are executed.
+17. Before-and-after audit results are documented.
+18. Remaining external setup tasks are clearly reported.
+
+The final objective is to establish EvideNow as a credible, discoverable and technically excellent transportation platform for Kerala's school and private public bus sectors.
+
+Begin by inspecting the repository. Then implement the required changes directly. Finish with verified test results and a clear implementation summary.

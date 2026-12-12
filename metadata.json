@@ -1,0 +1,6 @@
+{
+  "name": "EvideNow",
+  "description": "Live bus tracking and connected transportation management for schools, parents, passengers, and private bus operators across Kerala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
