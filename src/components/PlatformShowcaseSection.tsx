@@ -20,7 +20,7 @@ export function PlatformShowcaseSection({
     PLATFORM_PERSPECTIVES.find((p) => p.id === activeTab) ?? PLATFORM_PERSPECTIVES[0];
 
   return (
-    <section id="platform" className="bg-[#F3F4F6] py-20 sm:py-28">
+    <section id="platform" className="hidden sm:block bg-[#F3F4F6] py-20 sm:py-28">
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
