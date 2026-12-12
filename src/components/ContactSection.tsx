@@ -131,33 +131,39 @@ export function ContactSection({
 
     setIsSubmitting(true);
     try {
-      const response = await fetch('/api/enquiries', {
+      const emailBody = [
+        `Name: ${payload.fullName}`,
+        `Interested In: ${payload.interestedIn}`,
+        `Organization: ${payload.organizationName || '—'}`,
+        `Phone: ${payload.phoneNumber}`,
+        `Email: ${payload.email || '—'}`,
+        `Bus Count: ${payload.busCount || '—'}`,
+        `District: ${payload.district || '—'}`,
+        `Message: ${payload.message || '—'}`,
+      ].join('\n');
+
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(payload),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          access_key: import.meta.env.VITE_WEB3FORMS_KEY,
+          subject: `EvideNow Enquiry — ${payload.interestedIn} — ${payload.fullName}`,
+          from_name: payload.fullName,
+          replyto: payload.email || undefined,
+          message: emailBody,
+        }),
       });
 
-      const data = (await response.json()) as {
-        ok?: boolean;
-        referenceId?: string;
-        interestedIn?: string;
-        message?: string;
-        errors?: EnquiryValidationErrors;
-      };
+      const data = (await response.json()) as { success?: boolean; message?: string };
 
-      if (!response.ok || !data.ok) {
-        if (data.errors) {
-          setErrors(data.errors);
-        }
+      if (!response.ok || !data.success) {
         setServerError(
           data.message || 'Could not submit your enquiry. Please check your details and try again.'
         );
         return;
       }
 
-      const submittedCategory = data.interestedIn || formData.interestedIn;
+      const submittedCategory = formData.interestedIn;
       trackEvent('contact_form_submit', { category: submittedCategory });
       if (submittedCategory === 'School Transportation') {
         trackEvent('school_enquiry_submit', { category: submittedCategory });
@@ -166,9 +172,9 @@ export function ContactSection({
       }
 
       setSuccessInfo({
-        referenceId: data.referenceId || 'EVN-CONFIRMED',
+        referenceId: `EVN-${Date.now().toString(36).toUpperCase().slice(-6)}`,
         interestedIn: submittedCategory,
-        message: data.message || 'Your enquiry has been received.',
+        message: 'Your enquiry has been received. Our team will reach out shortly.',
       });
 
       setFormData({
