@@ -34,6 +34,7 @@ jobs:
         env:
           VITE_WEB3FORMS_KEY: ${{ secrets.VITE_WEB3FORMS_KEY }}
           VITE_SITE_URL: https://akshaylinson.github.io/busappwebpage
+          VITE_BASE_PATH: /busappwebpage/
 
       - uses: actions/configure-pages@v4
 
