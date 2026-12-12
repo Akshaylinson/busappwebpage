@@ -36,6 +36,9 @@ export interface BlogPost {
   references?: BlogReference[];
 }
 
+const base = typeof import.meta !== 'undefined' ? (import.meta.env?.BASE_URL ?? '/') : '/';
+const img = (path: string) => `${base.replace(/\/$/, '')}${path}`;
+
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'how-school-bus-tracking-works-for-parents',
@@ -54,7 +57,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'School Transport',
     lang: 'en-IN',
     readingTime: '4 min read',
-    featuredImage: '/images/evidenow-school-bus-tracking.webp',
+    featuredImage: img('/images/evidenow-school-bus-tracking.webp'),
     featuredImageAlt:
       'EvideNow School desktop fleet dashboard and parent mobile browser live bus tracking interface',
     status: 'published',
@@ -114,7 +117,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'School Transport',
     lang: 'en-IN',
     readingTime: '5 min read',
-    featuredImage: '/images/evidenow-kerala-mobility-ecosystem.webp',
+    featuredImage: img('/images/evidenow-kerala-mobility-ecosystem.webp'),
     featuredImageAlt:
       'Isometric overview of a connected school, yellow school bus, homes, and bus stops across Kerala',
     status: 'published',
@@ -176,7 +179,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Private Bus Transit',
     lang: 'en-IN',
     readingTime: '4 min read',
-    featuredImage: '/images/kerala-private-bus-tracking.webp',
+    featuredImage: img('/images/kerala-private-bus-tracking.webp'),
     featuredImageAlt:
       'Kerala private stage-carriage passenger bus alongside EvideNow mobile route discovery and operator schedule display',
     status: 'published',
@@ -227,7 +230,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Private Bus Transit',
     lang: 'en-IN',
     readingTime: '5 min read',
-    featuredImage: '/images/evidenow-connected-fleet-cta.webp',
+    featuredImage: img('/images/evidenow-connected-fleet-cta.webp'),
     featuredImageAlt:
       'EvideNow yellow school bus and private passenger bus connected across urban transport routes',
     status: 'published',
@@ -277,7 +280,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Malayalam Guide',
     lang: 'ml-IN',
     readingTime: '4 min read',
-    featuredImage: '/images/evidenow-hero-bus-tracking.webp',
+    featuredImage: img('/images/evidenow-hero-bus-tracking.webp'),
     featuredImageAlt:
       'EvideNow സ്കൂൾ ബസും സ്വകാര്യ ബസും ലൈവ് ട്രാക്കിംഗ് മൊബൈൽ ഇന്റർഫേസും',
     status: 'published',
@@ -327,7 +330,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'School Transport',
     lang: 'en-IN',
     readingTime: '2 min read',
-    featuredImage: '/images/evidenow-hero-bus-tracking.webp',
+    featuredImage: img('/images/evidenow-hero-bus-tracking.webp'),
     featuredImageAlt: 'EvideNow platform preview',
     status: 'draft',
     relatedSlugs: [],
